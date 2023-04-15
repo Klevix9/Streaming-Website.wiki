@@ -71,3 +71,49 @@ Time, Place, and Agenda for Next Meeting:
 
 -Time and place: Wednesday, 15:00-17:00, Online Meeting
 -Agenda: Assigning tasks on the actual project to start working
+
+
+# MEETING REPORT 3
+
+Team Name: ReelRave        Date of Meeting:	15.04.2023
+
+Start Time: 9:00   End Time: 10:15   Meeting Location:  Online Zoom Meeting
+
+Moderator: Klevi Xhani	       Recorder: Ankel Bega
+
+Other Members Present:	Xheon Alla, Uendi Tuda, Fjola Gjeloshi, Eneid Sina
+
+
+Members Absent:	None
+
+
+Topics Discussed:  		
+
+> Discussing the specifics for the week's project requirements
+> Deciding on the way it was going to be distributed among members
+> Deciding on which tasks every subgroup would have
+
+Decisions Made:
+
+> The overall work would be divided into three parts:
+   1. Use Cases
+   1. Activity Diagrams
+   1. State Diagram
+> There would be 4 subgroups which would be divided as follows with their respective tasks:
+   1. Ankel Bega, Kevin Merko            
+   2. Uendi Tuda, Fjola Gjeloshi         
+   3. Xhoen Alla, Eneid Sina             
+   4. Klevi Xhani
+> Each task would be assigned to one group
+
+Tasks Assigned:
+     1. Ankel Bega, Kevin Merko            State Diagrams
+     2. Uendi Tuda, Fjola Gjeloshi         Use Cases
+     3. Xhoen Alla, Eneid Sina             Activity Diagrams
+     4. Klevi Xhani                        Helping and supervising all three groups and uploading the data in GitHub
+
+
+Time, Place, and Agenda for Next Meeting:
+
+-Time and place: TBD, 10:00-12:00
+-Agenda: Discussing the next part of the project that would need to be completed
