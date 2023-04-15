@@ -1,1 +1,2 @@
+# Report 1
 I helped adjust the requirements for a website to ensure that it can acquire and manage content, integrate with other services, and operate on different platforms. This involved considering factors such as content availability, third-party services, database integration, platform compatibility, availability of APIs, and development timelines.
