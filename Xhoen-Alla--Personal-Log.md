@@ -1,2 +1,21 @@
 # Report 1
 I helped adjust the requirements for a website to ensure that it can acquire and manage content, integrate with other services, and operate on different platforms. This involved considering factors such as content availability, third-party services, database integration, platform compatibility, availability of APIs, and development timelines.
+
+# Report 2
+My task this week was to work together with Eneid on completing the UML Activity diagrams. I followed the following steps in doing so:
+Identify the process.
+List the activities.
+Determine the sequence.
+Add decision points.
+Define the start and end points.
+Refine the diagram.
+Validate the diagram.
+
+By following these steps, you can create a clear and accurate activity diagram to model a process.
+All the diagrams were made in SmartDraw and below are the diagrams made by me:
+Rate content-
+<img width="703" alt="Rate content" src="https://user-images.githubusercontent.com/99134787/232507879-0ad6049b-5a8b-4289-8fd3-1550ab0273f9.png">
+Manage Account-
+<img width="718" alt="manage account" src="https://user-images.githubusercontent.com/99134787/232507842-af9cd425-b031-4408-9d69-a8014b24d4e0.png">
+
+
