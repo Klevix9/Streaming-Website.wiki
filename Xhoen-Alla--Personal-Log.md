@@ -12,7 +12,7 @@ Refine the diagram.
 Validate the diagram.
 
 By following these steps, you can create a clear and accurate activity diagram to model a process.
-All the diagrams were made in SmartDraw and below are the diagrams made by me:
+All the diagrams were made in SmartDraw and below are the diagrams made by me :
 Rate content-
 <img width="703" alt="Rate content" src="https://user-images.githubusercontent.com/99134787/232507879-0ad6049b-5a8b-4289-8fd3-1550ab0273f9.png">
 Manage Account-
