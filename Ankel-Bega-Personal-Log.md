@@ -23,7 +23,7 @@ State Diagram-playing:
 State Diagram-Error:
 ![State Diagram-Error](https://user-images.githubusercontent.com/127737028/232696552-31827b70-ae9f-4772-b1f5-808e8d52a1eb.png)
 
-State Diagram-End 👍 
+State Diagram-End :
 
 ![State Diagram-End](https://user-images.githubusercontent.com/127737028/232696748-c443aa3e-abaf-427c-ae30-2329b566973e.png)
 
