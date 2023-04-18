@@ -1,4 +1,4 @@
-Report 1
+# Report 1
 
 My assignment was to collaborate with Ankel to create the UML State Diagrams for the website. The following steps were used to accomplish this task: Firstly, identify the specific object or system that requires modeling. Secondly, determine the various states that it can exist in. Thirdly, specify the transitions between these states. Fourthly, include the triggers and actions required for the transitions. If necessary, sub-states can be nested within each other. Finally, use standard notation to draw the UML state diagram and refine it as needed through review , for that we received some assistance from Klevi.
 
