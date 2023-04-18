@@ -15,7 +15,7 @@ Nest sub-states if necessary.
 Draw the UML state diagram using standard notation.
 Review and refine as needed.
 
-These are some of the diagrams i made:
+These are some of the diagrams I made:
 
 State Diagram-playing:
 ![State Diagram-playing](https://user-images.githubusercontent.com/127737028/232696377-8fa7cab8-9ae5-41a7-ab9d-8c9a25e41a78.png)
