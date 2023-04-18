@@ -5,7 +5,7 @@ My report this week will consist of database brainstorming , as well as committi
 
 
 
-## **#Report 2**
+# #Report 2
 I was tasked to work together with Kevin, and aided slightly by Klevi, on doing the UML State Diagrams for the website. In order to do so i followed these steps:
 Identify the object or system you want to model.
 Identify the different states it can be in.
