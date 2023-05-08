@@ -29,7 +29,7 @@ State Diagram-End :
 
 # Report 3
 
-This week me and Xhoen have worked together on 2 parts of documentation : Organization and Security Requirements. We filled them with requirements we thought were reasonable for the Categories of the documentation mentioned above
+This week me and Xhoen have worked together on 2 parts of documentation : Organizational and Security Requirements. We filled them with requirements we thought were reasonable for the Categories of the documentation mentioned above such as the project goals, technical infrastructure, Content management system (on the organizational requirements). I was more focused on the organizational requirement part but also helped Xhoen on the security requirements part , just like he helped me on my part.
 
 
 
