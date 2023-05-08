@@ -18,4 +18,5 @@ Rate content-
 Manage Account-
 <img width="718" alt="manage account" src="https://user-images.githubusercontent.com/99134787/232507842-af9cd425-b031-4408-9d69-a8014b24d4e0.png">
 
-
+#Report 3
+Ankel and I collaborated this week to work on two sections of the documentation, namely Organization and Security Requirements. Together, we identified and included requirements that we deemed reasonable for each of these categories.
