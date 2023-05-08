@@ -27,6 +27,9 @@ State Diagram-End :
 
 ![State Diagram-End](https://user-images.githubusercontent.com/127737028/232696748-c443aa3e-abaf-427c-ae30-2329b566973e.png)
 
+# Report 3
+
+This week me and Xhoen have worked together on 2 parts of documentation : Organization and Security Requirements. We filled them with requirements we thought were reasonable for the Categories of the documentation mentioned above
 
 
 
