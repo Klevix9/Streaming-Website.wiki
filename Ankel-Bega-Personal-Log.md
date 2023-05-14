@@ -31,6 +31,6 @@ State Diagram-End :
 
 This week me and Xhoen have worked together on 2 parts of documentation : Organizational and Security Requirements. We filled them with requirements we thought were reasonable for the Categories of the documentation mentioned above such as the project goals, technical infrastructure, Content management system (on the organizational requirements). I was more focused on the organizational requirement part but also helped Xhoen on the security requirements part , just like he helped me on my part.
 
+# Report 4
 
-
-
+During this week I was partnered up with Xhoen and worked on multiple parts of the documentation as it follows : Firstly we added more functional requirements to the requirements table , those being of medium to high priority , some of them being : Multi-Device synchronization, Parental Control, Notifications and reminders etc. Secondly we worked on fulfilling the Operational Requirements part with 9 requirements. As part of our last task for the week , that would be to fulfill the Environmental requirement
