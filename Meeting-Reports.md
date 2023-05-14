@@ -117,3 +117,38 @@ Time, Place, and Agenda for Next Meeting:
 
 -Time and place: TBD, 10:00-12:00
 -Agenda: Discussing the next part of the project that would need to be completed
+
+
+# MEETING REPORT 4
+
+Team Name: ReelRave        Date of Meeting:	10.05.2023
+
+Start Time: 9:00   End Time: 10:15   Meeting Location:  Online Zoom Meeting
+
+Moderator: Klevi Xhani	       Recorder: Ankel Bega
+
+Other Members Present:	Xheon Alla, Uendi Tuda, Fjola Gjeloshi, Eneid Sina
+
+
+Members Absent:	None
+
+
+Topics Discussed:  		
+
+> Discussing the specifics for the week's project requirements
+> Deciding on the way it was going to be distributed among members
+> Deciding on which tasks every subgroup would have
+
+Decisions Made:
+
+> Weekly topic would the Chapter 3.1 on the document (Functional requirements).
+> Each member can complete the task on his/her own but has to refer to other members' work.
+
+Tasks Assigned:
+     Each group member: Add 2-5 functional requirements on the document.
+
+
+Time, Place, and Agenda for Next Meeting:
+
+-Time and place: Online Zoom meeting, 10:00-12:00
+-Agenda: Finishing the requirement chapter of the documentation.
