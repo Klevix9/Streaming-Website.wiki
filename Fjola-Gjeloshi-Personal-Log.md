@@ -13,10 +13,6 @@ This week me and Uendi were tasked to work together on Use Cases.These are some 
 6. identified commonalities on the use cases we compared
 7.We repeated that for all users.
 
-These are some of the Use Cases we made:
-
-
-
 # Report 3
 
 This week Uendi and me were tasked to work together on Non-functional parts of documentation.We worked on:
@@ -27,4 +23,11 @@ This week Uendi and me were tasked to work together on Non-functional parts of d
 
 # Report 4
 
-This week me and Uendi continued working with Non-functional requirements.This time we worked on:
+This week me and Uendi continued working with Non-functional requirements.This time we worked on: 
+1.performance requirements 
+2.availability
+3.reliability 
+4.monitoring
+5.maintenance 
+6.integrity 
+7.security
