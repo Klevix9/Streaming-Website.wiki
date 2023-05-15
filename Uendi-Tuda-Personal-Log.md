@@ -1,6 +1,6 @@
 # Report 1
 
-My report this week consists of collecting data for 
+My report this week consists of collecting data for our projects idea. 
 
 
 
