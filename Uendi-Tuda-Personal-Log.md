@@ -15,6 +15,6 @@ We created the use cases in lucidcharts website.
 
 
 # Report 3
-Again i was paired with Fjola and for this part of the project we worked on the Non-Functional Requirements part of the document.
+Again i was paired with Fjola and for this part of the project we worked on the Non-Functional Requirements part of the document. They are placed in the table as the documentation example provided. 
 
 
