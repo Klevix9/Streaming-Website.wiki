@@ -11,10 +11,22 @@ Pick one of those users.
 Define what that user wants to do on the site.
 For each use case, decide on the normal course of events when that user is using the site.
 Describe the basic course in the description for the use case.
-We created the use cases in lucidcharts website.
+We created the use cases in lucid charts website.
 
 
 # Report 3
-Again i was paired with Fjola and for this part of the project we worked on the Non-Functional Requirements part of the document. They are placed in the table as the documentation example provided. 
+Again I was paired with Fjola and for this part of the project we worked on the Non-Functional Requirements part of the document. We worked on:
+product requirements, 
+user interface requirements, 
+usability and efficiency.
 
+# Report 4
+We continued working on Non-Functional Requirements and completing the document. We worked on 
+performance requirements 
+availability
+reliability
+monitoring 
+maintenance 
+integrity
+security
 
