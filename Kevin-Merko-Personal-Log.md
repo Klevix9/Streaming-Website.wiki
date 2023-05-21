@@ -1,4 +1,4 @@
-# Report 1
+# Report 2
 
 My assignment was to collaborate with Ankel to create the UML State Diagrams for the website. The following steps were used to accomplish this task: Firstly, identify the specific object or system that requires modeling. Secondly, determine the various states that it can exist in. Thirdly, specify the transitions between these states. Fourthly, include the triggers and actions required for the transitions. If necessary, sub-states can be nested within each other. Finally, use standard notation to draw the UML state diagram and refine it as needed through review , for that we received some assistance from Klevi.
 
@@ -11,3 +11,18 @@ State Diagram-Minimized:
 State Diagram-fullscreen : 
 
 ![State Diagram-fullscreen](https://user-images.githubusercontent.com/127737028/232782074-52f2347e-335a-4807-af2b-13742b751fc1.png)
+
+#Report 3
+
+In this phase of the project I was assigned to do the usability requirements. I had to name them first and then describe each of them in terms of our project. They were:
+
+* Efficiency, which refers to the ability of the website to provide an easy and fast way for users to access and watch the content users wants.
+* Performance Requirements which specify static and dynamic numerical requirements placed on the system or on human interaction with the system.
+* Space Requirements that refers to the amount of storage space needed to host the movies and shows on our website.
+* Dependability which refers to the reliability and consistency of the streaming website's performance.
+* Availability
+* Reliability, that means that users can consistently access and view movies and shows without encountering technical issues or interruptions.
+* Monitoring, the goal of monitoring is to ensure that the website is meeting the needs of its users and providing a positive user experience.
+* Maintenance, ensuring that the website is functioning properly and providing a good user experience on an ongoing basis.
+* Integrity, ensuring that the website functions as expected, with minimal errors or glitches, and that the content is always available and accessible to users.
+* Security, to ensure that the system is protected from malicious or accidental access, modification, disclosure, destruction
