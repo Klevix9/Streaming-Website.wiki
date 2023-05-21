@@ -34,3 +34,9 @@ This week me and Xhoen have worked together on 2 parts of documentation : Organi
 # Report 4
 
 During this week I was partnered up with Xhoen and worked on multiple parts of the documentation as it follows : Firstly we added more functional requirements to the requirements table , those being of medium to high priority , some of them being : Multi-Device synchronization, Parental Control, Notifications and reminders etc. Secondly we worked on fulfilling the Operational Requirements part with 9 requirements. As part of our last task for the week , that would be to fulfill the Environmental requirement
+
+# Report 5 
+
+My task this week was to create the UML class diagrams for our streaming website. Knowing that it is used to model the static view of a system by showing the classes, their attributes, methods, and relationships with other classes , I came up with  multiple ways the classes can interact with each other and what they contain inside. Below the UML class diagram will be presented : 
+
+<img width="500" alt="UML class Diagram Ankel FINAL" src="https://github.com/Klevix9/Streaming-Website/assets/127737028/346c5b06-96a8-442e-a178-a523ac190a11">
