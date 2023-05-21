@@ -12,7 +12,7 @@ State Diagram-fullscreen :
 
 ![State Diagram-fullscreen](https://user-images.githubusercontent.com/127737028/232782074-52f2347e-335a-4807-af2b-13742b751fc1.png)
 
-#Report 3
+# Report 3
 
 In this phase of the project I was assigned to do the usability requirements. I had to name them first and then describe each of them in terms of our project. They were:
 
