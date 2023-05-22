@@ -23,3 +23,22 @@ This week's topic was for each of the members to contribute to the functional re
 6. The website should provide users with the ability to resume playback from where they left off.
 7. The website should allow users to subscribe to different plans with different features and prices.
 8. The website should allow users to cancel their subscriptions at any time.
+
+
+# Report 4
+My topic this week was to review, edit and finish all the functional requirements of the website. This week I added 14 more functional requirements of which here are some examples:
+
+1. Multiple Device Support
+2. Content Categorization
+3. Content Sorting
+4. Recommendations from Friends
+5. Advanced Playback Controls
+6. Watchlist
+7. Multiple Payment Options
+8. User Activity Tracking
+
+
+
+
+
+
