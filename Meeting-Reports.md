@@ -152,3 +152,44 @@ Time, Place, and Agenda for Next Meeting:
 
 -Time and place: Online Zoom meeting, 10:00-12:00
 -Agenda: Finishing the requirement chapter of the documentation.
+
+
+# MEETING REPORT 5
+
+Team Name: ReelRave        Date of Meeting:	15.05.2023
+
+Start Time: 15:00   End Time: 17:00   Meeting Location:  Online Zoom Meeting
+
+Moderator: Klevi Xhani	       Recorder: Ankel Bega
+
+Other Members Present:	Xheon Alla, Uendi Tuda, Fjola Gjeloshi, Eneid Sina
+
+
+Members Absent:	None
+
+
+Topics Discussed:  		
+
+> Discussing the specifics for the week's project requirements
+> Deciding on the way it was going to be distributed among members
+> Deciding on which tasks every subgroup would have
+
+
+Decisions Made:
+
+The week's topic would be UML diagrams: UML Class diagrams, Communication diagram, and Sequence diagram.
+Each diagram would be assigned to one subgroup
+Finishing and editing the functional requirements missing from last week.
+
+
+Tasks Assigned:
+     > Ankel Bega and Eneid Sina - Class Diagram
+     > Kevin Merko and Xhoen Alla - Sequence diagram
+     > Uendi Tuda Fjola Gjeloshi - Communication Diagram
+     > Klevi Xhani - Functional requirements
+
+
+Time, Place, and Agenda for Next Meeting:
+
+-Time and place: TBD, 15:00-17:00
+-Agenda: Upon receiving more information from the Professors it would be determined what topics would be discussed at the next meeting.
