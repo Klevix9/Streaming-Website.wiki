@@ -22,7 +22,14 @@ In this phase of the project I was assigned to do the usability requirements. I 
 * Dependability which refers to the reliability and consistency of the streaming website's performance.
 * Availability
 * Reliability, that means that users can consistently access and view movies and shows without encountering technical issues or interruptions.
+
+# Report 4
+
+In this phase of the project I continued working on usability requirements. They were:
+
 * Monitoring, the goal of monitoring is to ensure that the website is meeting the needs of its users and providing a positive user experience.
 * Maintenance, ensuring that the website is functioning properly and providing a good user experience on an ongoing basis.
 * Integrity, ensuring that the website functions as expected, with minimal errors or glitches, and that the content is always available and accessible to users.
 * Security, to ensure that the system is protected from malicious or accidental access, modification, disclosure, destruction
+
+# Report 5
