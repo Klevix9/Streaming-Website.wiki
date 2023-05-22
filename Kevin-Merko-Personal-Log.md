@@ -33,3 +33,7 @@ In this phase of the project I continued working on usability requirements. They
 * Security, to ensure that the system is protected from malicious or accidental access, modification, disclosure, destruction
 
 # Report 5
+
+In this phase of the project I was assigned to do the usability requirements.
+
+![Sequence Diagram](https://github.com/KevinMerko/desktop-tutorial/blob/main/wiki_images/Sequence%20Diagram.drawio.svg)
