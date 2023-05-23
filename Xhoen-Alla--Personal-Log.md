@@ -24,3 +24,6 @@ Ankel and I collaborated this week to work on two sections of the documentation,
 
 # Report 4
 During this week, Ankel and I collaborated on the documentation, addressing multiple areas. We added functional requirements of medium to high priority to the table, covering features like Multi-Device synchronization, Parental Control, and Notifications. Next, we concentrated on fulfilling nine Operational Requirements.
+
+# Report 5
+This week I worked with Ankel and I helped him to create the UML class diagrams for our streaming website.
