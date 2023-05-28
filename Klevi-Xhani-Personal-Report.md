@@ -38,7 +38,7 @@ My topic this week was to review, edit and finish all the functional requirement
 8. User Activity Tracking
 
 # Report 4
-This week, my primary focus was on ensuring the accuracy and quality of our team's work. As part of my role, I took on the responsibility of double-checking everyone's assignments, projects, and tasks. 
+This week, my primary focus was on ensuring the accuracy and quality of our team's work. As part of my role, I took on the responsibility of double-checking everyone's tasks. 
 
 
 
