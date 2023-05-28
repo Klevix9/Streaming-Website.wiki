@@ -193,3 +193,40 @@ Time, Place, and Agenda for Next Meeting:
 
 -Time and place: TBD, 15:00-17:00
 -Agenda: Upon receiving more information from the Professors it would be determined what topics would be discussed at the next meeting.
+
+
+# MEETING REPORT 6
+
+Team Name: ReelRave        Date of Meeting:	22.05.2023
+
+Start Time: 15:00   End Time: 17:00   Meeting Location:  Online Zoom Meeting
+
+Moderator: Klevi Xhani	       Recorder: Ankel Bega
+
+Other Members Present:	Xheon Alla, Uendi Tuda, Fjola Gjeloshi, Eneid Sina
+
+
+Members Absent:	None
+
+
+Topics Discussed:  		
+
+> Discussing the specifics for the week's project requirements
+> Deciding on the way it was going to be distributed among members
+> Deciding on which tasks every subgroup or member would have
+
+
+Decisions Made:
+Completing Chapter 3 is the week's topic
+Each member would contribute by completing a topic without a clear-cut division.
+Each member would double-check the previously completed tasks to ensure quality.
+
+Tasks Assigned:
+     > Each member would complete any chapter they see fit.
+     > Each member would check previously completed chapters.
+
+
+Time, Place, and Agenda for Next Meeting:
+
+-Time and place: TBD, 15:00-17:00
+-Agenda: Upon receiving more information from the Professors it would be determined what topics would be discussed on the next meeting.
