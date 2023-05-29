@@ -29,5 +29,5 @@ During this week, Ankel and I collaborated on the documentation, addressing mult
 This week I worked with Ankel and I helped him to create the UML class diagrams for our streaming website.
 
 # Report 6 
-This week I teamed up with Ankel and I helped him with parts of the documentation such as: performance regulatory
+This week I teamed up with Ankel and I helped him with parts of the documentation such as: performance and regulatory
 
