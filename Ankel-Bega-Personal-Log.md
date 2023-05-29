@@ -40,3 +40,7 @@ During this week I was partnered up with Xhoen and worked on multiple parts of t
 My task this week was to create the UML class diagrams for our streaming website. Knowing that it is used to model the static view of a system by showing the classes, their attributes, methods, and relationships with other classes , I came up with  multiple ways the classes can interact with each other and what they contain inside. Below the UML class diagram will be presented : 
 
 <img width="500" alt="UML class Diagram Ankel FINAL" src="https://github.com/Klevix9/Streaming-Website/assets/127737028/346c5b06-96a8-442e-a178-a523ac190a11">
+
+# Report 6
+
+This week I have worked on different parts of the documentation such as : external, performance ,regulatory ,ethical ,accounting ,domain and legislative requirements.
