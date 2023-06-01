@@ -37,3 +37,8 @@ In this phase of the project I continued working on usability requirements. They
 In this phase of the project I was assigned to do the usability requirements.
 
 ![Sequence Diagram](https://github.com/KevinMerko/desktop-tutorial/blob/main/wiki_images/Sequence%20Diagram.drawio.svg)
+
+# Report 6
+In this phase I was tasked to help Ankel with some extra information for some of external requirements like : 
+* Regulatory requirements (licensing and copyright, intelectual property rights, age restrictions, payment embilling, etc).
+* Ethical requirements (copyright compliance, user privacy, costumer support, etc).
