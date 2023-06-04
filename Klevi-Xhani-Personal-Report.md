@@ -12,7 +12,7 @@ In more specific terms I helped Xhoen and Eneid by giving examples of how their 
 # Report 4
 For this week my task was to work on the functional requirements of the project. They are placed in the table as the documentation example provided. I came up with 9 functional requirements and equipped each one with a concise comment and the priority that condition has (high, medium, or low). I also helped Ankel with Organizational Requirements.
 
-# Report 4
+# Report 5
 This week's topic was for each of the members to contribute to the functional requirements chapter on the documentation. I added 9 requirements which are the following:
 
 1. The website should allow users to browse and search for movies, TV shows, and other video content.
@@ -25,7 +25,7 @@ This week's topic was for each of the members to contribute to the functional re
 8. The website should allow users to cancel their subscriptions at any time.
 
 
-# Report 4
+# Report 6
 My topic this week was to review, edit and finish all the functional requirements of the website. This week I added 14 more functional requirements of which here are some examples:
 
 1. Multiple Device Support
@@ -37,7 +37,7 @@ My topic this week was to review, edit and finish all the functional requirement
 7. Multiple Payment Options
 8. User Activity Tracking
 
-# Report 4
+# Report 7
 This week, my primary focus was on ensuring the accuracy and quality of our team's work. As part of my role, I took on the responsibility of double-checking everyone's tasks. 
 
 
